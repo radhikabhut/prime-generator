@@ -29,8 +29,3 @@ func defineRoutes(server *gin.Engine, v *view.View) {
 		v1.GET("/prime/history", v.GetHistory)
 	}
 }
-
-// definrRoute is kept for backwards compatibility
-func definrRoute(server *gin.Engine, v *view.View) {
-	defineRoutes(server, v)
-}
